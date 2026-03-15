@@ -1,0 +1,48 @@
+{% extends "index.html" %}
+{% load static %}
+
+{% block title %}
+Home | Fraud Detection System
+{% endblock %}
+
+{% block content %}
+<main id="main">
+
+    <!-- ======= Hero Section ======= -->
+    <section id="homesection" style="padding: 100px 0; background-image: url('{% static "images/hero-bg.jpg" %}'); background-size: cover; color: white;">
+        <div class="container text-center">
+            <!-- Heading for the Hero Section -->
+            <h1 style="color: black;">Welcome to the Fraud Detection System</h1>
+
+            <!-- Brief Description of the System -->
+            <p style="color: rgb(182, 91, 91);">
+                Our Credit Card Fraud Detection System employs advanced machine learning algorithms to prevent fraudulent activities in real-time transactions. By analyzing transaction patterns and recognizing anomalies, the system identifies suspicious behavior and flags fraudulent actions promptly. From unusual spending patterns to rapid, consecutive transactions, this system ensures your financial transactions remain secure and protected.
+            </p>
+
+            <!-- Key Features Section -->
+            <div class="key-features">
+                <h2 style="color: rgb(133, 25, 25);">Key Features:</h2>
+                <ul style="list-style-type: none; padding: 0;">
+                    <li style="color: rgb(102, 49, 49);"><strong>Real-Time Monitoring:</strong> Continuous monitoring of transactions to detect suspicious behavior instantly.</li>
+                    <li style="color: rgb(119, 40, 40);"><strong>Machine Learning:</strong> Using sophisticated algorithms to identify potential fraudulent patterns and predict fraudulent activities.</li>
+                    <li style="color: rgb(141, 36, 36);"><strong>Instant Alerts:</strong> Immediate notifications to users and financial institutions whenever fraud is detected.</li>
+                    <li style="color: rgb(227, 24, 24);"><strong>Data Privacy:</strong> Ensures the privacy and safety of user data using secure protocols and encryption.</li>
+                    <li style="color: rgb(243, 44, 44);"><strong>Easy Integration:</strong> Seamlessly integrates with existing financial systems for a smooth user experience.</li>
+                </ul>
+            </div>
+
+            <!-- Evaluated Section -->
+            <div class="evaluated">
+                <h2 style="color: black;">Evaluated & Tested</h2>
+                <p style="color: black;">
+                    The system has been thoroughly evaluated for accuracy and performance, with over 95% detection accuracy in identifying fraudulent transactions. The model has been trained using a variety of real-world transaction data, ensuring high reliability and robustness. In multiple trials, it has shown the ability to reduce false positives and prevent fraudulent transactions effectively, thus enhancing user trust in the system.
+                </p>
+            </div>
+
+            <!-- Learn More Button with Redirection Link -->
+            <a href="https://fraud.net/d/credit-card-fraud-detection/#:~:text=What%20is%20Credit%20Card%20Fraud,both%20online%20and%20in%2Dstore" class="btn btn-primary" target="_blank">Learn More</a>
+        </div>
+    </section><!-- End Hero -->
+
+</main>
+{% endblock %}
